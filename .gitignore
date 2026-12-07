@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.log
+report/make_report.py
+tests/test_evidence.json
