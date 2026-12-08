@@ -1,7 +1,7 @@
 # Advanced ML - Assignment 4: AutoML (tuning batch size and activation)
 
 Digits-only Federated EMNIST (10 classes), network 784-64-10, SGD, macro-F1. Tuned: batch size B (16-1024) and activation (relu/sigmoid/tanh).
-Report: `report/report.pdf` (7 pages).
+Report: `report/report.pdf` (10 pages).
 
 ```
 README.md, requirements.txt
